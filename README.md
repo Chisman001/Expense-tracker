@@ -13,7 +13,7 @@ A simple frontend expense tracker built with HTML, CSS, and JavaScript.
 - JavaScript
 
 ## Live Demo
-(coming soon)
+https://chisman-expense-tracker.netlify.app/
 
 ---
 
